@@ -4,7 +4,7 @@
 
 We are a software company in Tashkent, Uzbekistan. We build websites and web platforms, 1C:Enterprise solutions, integrations, Telegram bots and Mini Apps, and mobile apps.
 
-**[Website](https://tamalsoft.uz/en/)** · **[Live demos](#live-demos)** · **[Videos](https://www.youtube.com/@tamalsoft)** · **[Write to us on Telegram](https://t.me/tamalsoft_admin)**
+**[Website](https://tamalsoft.uz/en/)** · **[Live demos](#user-content-live-demos)** · **[Videos](https://www.youtube.com/@tamalsoft)** · **[Write to us on Telegram](https://t.me/tamalsoft_admin)**
 
 ## Live demos
 
