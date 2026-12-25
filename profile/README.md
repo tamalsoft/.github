@@ -13,7 +13,7 @@ They open in any browser, on a phone or a computer. There is nothing to install,
 - **[Aytpos](https://itsdotnet.github.io/aytpos-demo/)**: till, sales and stock for shops, and Aytpos Usta for craftsmen. No login. The first opening can take half a minute.
 - **[Savodim](https://itsdotnet.github.io/savodim-demo/)**: an online learning centre with books, video lessons, an exam and a certificate. Choose a guest, a student or a teacher in the yellow bar on top.
 - **[Savodim admin panel](https://itsdotnet.github.io/savodim-demo/admin/)**: orders, payments, courses and statistics. Choose the administrator in the same yellow bar.
-- **[Xatla](https://tamalsoft.uz/demos/xatla/)**: stock counts on a phone, by barcode. Log in as a test employee, then scan the [test barcodes](https://tamalsoft.uz/demos/xatla/codes.html) from a computer screen.
+- **[Xatla](https://demo.xatla.uz/)**: stock counts on a phone, by barcode. Log in as a test employee, then scan the [test barcodes](https://demo.xatla.uz/codes.html) from a computer screen.
 
 ## Our work
 
@@ -26,7 +26,7 @@ They open in any browser, on a phone or a computer. There is nothing to install,
     </td>
     <td width="50%" valign="top">
       <a href="https://tamalsoft.uz/en/work/xatla/"><img src="xatla.jpg" alt="Xatla: phone-based stock counts for a pharmacy warehouse"></a>
-      <p><b>Xatla</b> counts warehouse stock in any phone's browser: scan the cell, scan the product, enter the quantity. The counts go back to 1C. <a href="https://tamalsoft.uz/demos/xatla/">Live demo</a> · <a href="https://youtu.be/FgeBQZ71R8A">Video</a></p>
+      <p><b>Xatla</b> counts warehouse stock in any phone's browser: scan the cell, scan the product, enter the quantity. The counts go back to 1C. <a href="https://demo.xatla.uz/">Live demo</a> · <a href="https://youtu.be/FgeBQZ71R8A">Video</a></p>
       <p><sub>React · TypeScript · Vite · 1C HTTP service</sub></p>
     </td>
   </tr>
