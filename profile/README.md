@@ -10,7 +10,7 @@ We are a software company in Tashkent, Uzbekistan. We build websites and web pla
 
 They open in any browser, on a phone or a computer. There is nothing to install, and all the data is made up.
 
-- **[Aytpos](https://itsdotnet.github.io/aytpos-demo/)**: till, sales and stock for shops, and Aytpos Usta for craftsmen. No login. The first opening can take half a minute.
+- **[Aytpos](https://demo.aytpos.uz/)**: till, sales and stock for shops, and Aytpos Usta for craftsmen. No login: a sample shop of your own opens right away.
 - **[Savodim](https://itsdotnet.github.io/savodim-demo/)**: an online learning centre with books, video lessons, an exam and a certificate. Choose a guest, a student or a teacher in the yellow bar on top.
 - **[Savodim admin panel](https://itsdotnet.github.io/savodim-demo/admin/)**: orders, payments, courses and statistics. Choose the administrator in the same yellow bar.
 - **[Xatla](https://demo.xatla.uz/)**: stock counts on a phone, by barcode. Log in as a test employee, then scan the [test barcodes](https://demo.xatla.uz/codes.html) from a computer screen.
