@@ -15,31 +15,24 @@ They open in any browser, on a phone or a computer. There is nothing to install,
 - **[Savodim admin panel](https://itsdotnet.github.io/savodim-demo/admin/)**: orders, payments, courses and statistics. Choose the administrator in the same yellow bar.
 - **[Xatla](https://demo.xatla.uz/)**: stock counts on a phone, by barcode. Log in as a test employee, then scan the [test barcodes](https://demo.xatla.uz/codes.html) from a computer screen. Website: [xatla.uz](https://xatla.uz/en/)
 
-## Our work
+## Our products
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://tamalsoft.uz/en/work/karvon/"><img src="karvon.jpg" alt="Karvon: delivery logistics platform"></a>
       <p><b>Karvon</b>, our own product, now in the pilot stage. Invoices arrive from 1C, routes are planned on real roads, and each driver gets the day's trip in a Telegram Mini App.</p>
       <p><sub>.NET 10 · PostgreSQL · React 19 · TypeScript</sub></p>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://tamalsoft.uz/en/work/xatla/"><img src="xatla.jpg" alt="Xatla: phone-based stock counts for a pharmacy warehouse"></a>
       <p><b>Xatla</b> counts warehouse stock in any phone's browser: scan the cell, scan the product, enter the quantity. The counts go back to 1C. <a href="https://demo.xatla.uz/">Live demo</a> · <a href="https://youtu.be/FgeBQZ71R8A">Video</a></p>
       <p><sub>React · TypeScript · Vite · 1C HTTP service</sub></p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://tamalsoft.uz/en/work/deskpilot/"><img src="deskpilot.jpg" alt="Deskpilot: a bot that checks goods receipts for a pharmacy wholesaler"></a>
-      <p><b>Deskpilot</b> checks every new goods receipt on its own: quantities, marking codes, product codes and expiry dates. The report arrives in Telegram, with Excel files.</p>
-      <p><sub>Python · Telegram Bot API · 1C</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://tamalsoft.uz/en/work/server-bot/"><img src="server-bot.jpg" alt="Server monitoring bot: servers, services and deploys in Telegram"></a>
-      <p><b>Server monitoring bot</b>, our internal tool. It watches servers, services, websites and SSL certificates, and reports a failure in Telegram at once. Restarts and deploys run behind a confirm button.</p>
-      <p><sub>Python · aiogram 3 · systemd</sub></p>
+    <td width="33%" valign="top">
+      <a href="https://tamalsoft.uz/en/work/aytpos/"><img src="aytpos.jpg" alt="Aytpos: till, stock and customer debts for shops"></a>
+      <p><b>Aytpos</b> is a till for building-material shops: the seller says or types the order, and the receipt fills itself. It sells without internet too. <a href="https://demo.aytpos.uz/">Live demo</a></p>
+      <p><sub>React · PostgreSQL · IndexedDB · Web Speech API</sub></p>
     </td>
   </tr>
 </table>
