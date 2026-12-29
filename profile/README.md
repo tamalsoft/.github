@@ -12,7 +12,7 @@ They open in any browser, on a phone or a computer. There is nothing to install,
 
 - **[Aytpos](https://demo.aytpos.uz/)**: till, stock and customer debts for shops. No login: a sample shop of your own opens right away. Website: [aytpos.uz](https://aytpos.uz/)
 - **[Savodim](https://demo.savodim.uz/)**: an online learning centre for Arabic, with books, video lessons, homework, an exam and a certificate. Choose the guest or the student in the yellow bar on top. Website of the book: [savodim.uz](https://savodim.uz/en/)
-- **[Xatla](https://demo.xatla.uz/)**: stock counts on a phone, by barcode. Log in as a test employee, then scan the [test barcodes](https://demo.xatla.uz/codes.html) from a computer screen. Website: [xatla.uz](https://xatla.uz/en/)
+- **[Xatla](https://demo.xatla.uz/)**: warehouse stock and stock counts by phone. No login: you get a sample warehouse of your own for a day. Open it on a computer, point your phone at the QR code and count a shelf. Website: [xatla.uz](https://xatla.uz/en/)
 
 ## Our products
 
@@ -24,9 +24,9 @@ They open in any browser, on a phone or a computer. There is nothing to install,
       <p><sub>.NET 10 · PostgreSQL · React 19 · TypeScript</sub></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://tamalsoft.uz/en/work/xatla/"><img src="xatla.jpg" alt="Xatla: phone-based stock counts for a pharmacy warehouse"></a>
-      <p><b>Xatla</b> counts warehouse stock in any phone's browser: scan the cell, scan the product, enter the quantity. The counts go back to 1C. <a href="https://demo.xatla.uz/">Live demo</a> · <a href="https://youtu.be/FgeBQZ71R8A">Video</a></p>
-      <p><sub>React · TypeScript · Vite · 1C HTTP service</sub></p>
+      <a href="https://tamalsoft.uz/en/work/xatla/"><img src="xatla.jpg" alt="Xatla: warehouse stock and stock counts by phone"></a>
+      <p><b>Xatla</b> shows which product lies in which cell and how much is left. Staff scan and count with their phones, and the manager sees the result on the computer. It works without 1C, and 1C can connect through the API. <a href="https://demo.xatla.uz/">Live demo</a> · <a href="https://youtu.be/FgeBQZ71R8A">Video</a></p>
+      <p><sub>Node.js · PostgreSQL · React · TypeScript</sub></p>
     </td>
     <td width="33%" valign="top">
       <a href="https://tamalsoft.uz/en/work/aytpos/"><img src="aytpos.jpg" alt="Aytpos: till, stock and customer debts for shops"></a>
